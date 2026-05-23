@@ -16,3 +16,4 @@ Use the Script [Compute_IoU.py] . In the command line, Enter
 
 ## Author
 
+[Adhithya S U](https://github.com/Adhieeeh/Compute_IoU.git)
